@@ -1,1 +1,7 @@
-Welcome to the WeGit wiki!
+* [为什么要做一个小程序](https://github.com/mirrorhanyu/WeGit/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%81%9A%E4%B8%80%E4%B8%AA%E5%B0%8F%E7%A8%8B%E5%BA%8F)
+* [开发小程序需要准备什么](https://github.com/mirrorhanyu/WeGit/wiki/%E5%BC%80%E5%8F%91%E5%B0%8F%E7%A8%8B%E5%BA%8F%E9%9C%80%E8%A6%81%E5%87%86%E5%A4%87%E4%BB%80%E4%B9%88)
+* [WeGit 技术雷达](https://github.com/mirrorhanyu/WeGit/wiki/WeGit-技术雷达)
+* [小程序技术选型](https://github.com/mirrorhanyu/WeGit/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%8A%80%E6%9C%AF%E9%80%89%E5%9E%8B)
+* [小程序项目结构和框架](https://github.com/mirrorhanyu/WeGit/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84%E5%92%8C%E6%A1%86%E6%9E%B6)
+* [小程序后端技术选型](https://github.com/mirrorhanyu/WeGit/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%90%8E%E7%AB%AF%E6%8A%80%E6%9C%AF%E9%80%89%E5%9E%8B)
+* [小程序后端项目结构和框架](https://github.com/mirrorhanyu/WeGit/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84%E5%92%8C%E6%A1%86%E6%9E%B6)
